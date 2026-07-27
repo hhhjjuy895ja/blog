@@ -10,6 +10,9 @@ export const dynamicConfig: DynamicConfig = {
 	// 动态头像和名称的跳转地址，支持站内路径或完整 URL
 	profileUrl: "/about/",
 
+	// 动态头像地址
+	// avatarUrl: "/favicon/Avatar.webp",
+
 	// 是否为每条动态启用评论，需要先在 commentConfig.ts 启用评论系统
 	showComment: true,
 
@@ -27,12 +30,12 @@ export const dynamicConfig: DynamicConfig = {
 	// Memos 记得配置 CORS，否则可能会出现跨域问题
 	memos: {
 		// 是否启用 Memos 数据源
-		enable: false,
+		enable: true,
 
 		// Memos 实例地址
-		apiUrl: "https://memos.example.com",
+		apiUrl: "https://memos.sooday.dpdns.org/",
 
 		// Memos 用户标识，如 "users/你的memos用户名"，用于过滤指定用户的动态
-		parent: "users/xiaye",
+		parent: "users/blog",
 	},
 };
