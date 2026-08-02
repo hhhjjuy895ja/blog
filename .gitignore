@@ -37,6 +37,9 @@ cache/
 package/
 .obsidian/
 
+# pnpm store
+.pnpm-store/
+
 # vibe coding
 .codex*
 .claude
