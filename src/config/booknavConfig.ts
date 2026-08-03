@@ -25,20 +25,17 @@ export const booknavPageConfig: BooknavPageConfig = {
 // 每个数组项是一个分类组，分类组内的 items 是该分类下的书签
 export const booknavConfig: BooknavGroup[] = [
 	{
-		id: "dev",
-		name: "开发",
-		icon: "material-symbols:code-rounded",
-		desc: "写代码时离不开的站点",
+		id: "web",
+		name: "应用",
+		icon: "material-symbols:home-outline-rounded",
+		desc: "我的个人应用",
 		weight: 100,
 		items: [
 			{
-				title: "GitHub",
-				url: "https://github.com",
-				desc: "全球最大的代码托管平台",
-				// icon 字段可以使用 astro-icon 图标库的图标名称
-				// 也可以使用图片 URL 和本地图片路径
-				// 不填则会通过接口自动获取目标站点的 favicon 图标（需要在上面配置）
-				icon: "fa7-brands:github",
+				title: "博客图床",
+				url: "https://blog-imgbed.sooday.dpdns.org/",
+				desc: "我的博客图片床服务",
+				icon: "https://cloudflare-imgbed-dmu.pages.dev/file/icon/UzKt3Ikv.webp",
 				weight: 10,
 			},
 			{
