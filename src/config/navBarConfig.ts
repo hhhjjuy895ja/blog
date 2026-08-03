@@ -58,6 +58,9 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 
 			// 相册
 			LinkPresets.Gallery,
+			
+			// 书签导航
+			LinkPresets.Booknav,
 
 			// 追番
 			LinkPresets.Anime,
