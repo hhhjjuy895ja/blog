@@ -12,7 +12,7 @@ draft: false
 pinned: true
 slug: MC-JC
 ---
-# 简幻欢 · 我的世界服务器指南
+# [简幻欢 · 我的世界服务器指南 ](https://mc-server-opening-tutorial-html.sooday.dpdns.org/)
 
 > **一站式参考手册**：涵盖服务器注册、Java 版本选择、常用指令，以及 Fabric / Forge / NeoForge 三种服务端的安装与启动配置。
 
