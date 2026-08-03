@@ -73,6 +73,13 @@ export const booknavConfig: BooknavGroup[] = [
 				icon: "https://cloudflare-imgbed.sooday.dpdns.org/file/图标/WQx4L0NO.webp",
 				weight: 10,
 			},
+			{
+				title: "MC",
+				url: "https://mc-server-opening-tutorial-html.sooday.dpdns.org/",
+				desc: "开服教程",
+				icon: "https://cloudflare-imgbed-dmu.pages.dev/file/icon/YH4jjduq.webp",
+				weight: 10,
+			},
 		],
 	},
 	{
@@ -271,6 +278,33 @@ export const booknavConfig: BooknavGroup[] = [
 				title: "熊喵VFX",
 				url: "https://xmvfx.com/",
 				desc: "插件",
+				weight: 10,
+			},
+		],
+	},
+    {
+		id: "mc",
+		name: "MC",
+		icon: "material-symbols:auto-stories-outline-rounded",
+		desc: "MC相关",
+		weight: 70,
+		items: [
+			{
+				title: "LittleSkin",
+				url: "https://littleskin.cn/",
+				desc: "皮肤",
+				weight: 10,
+			},
+			{
+				title: "MC资源站",
+				url: "https://www.getmc.cc/",
+				desc: "MC资源站",
+				weight: 10,
+			},
+			{
+				title: "我的世界中文论坛",
+				url: "https://www.xyebbs.com/",
+				desc: "我的世界中文论坛",
 				weight: 10,
 			},
 		],
