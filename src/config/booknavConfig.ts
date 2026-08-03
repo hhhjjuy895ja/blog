@@ -73,13 +73,6 @@ export const booknavConfig: BooknavGroup[] = [
 				icon: "https://cloudflare-imgbed.sooday.dpdns.org/file/图标/WQx4L0NO.webp",
 				weight: 10,
 			},
-			{
-				title: "MC",
-				url: "https://mc-server-opening-tutorial-html.sooday.dpdns.org/",
-				desc: "开服教程",
-				icon: "https://cloudflare-imgbed-dmu.pages.dev/file/icon/YH4jjduq.webp",
-				weight: 10,
-			},
 		],
 	},
 	{
