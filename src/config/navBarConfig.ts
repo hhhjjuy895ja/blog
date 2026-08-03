@@ -65,8 +65,12 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			// 番组计划
 			LinkPresets.Bangumi,
 
-			// 书签导航
-			LinkPresets.Booknav,
+			{
+				name: "相册",
+				url: "https://blog-imgbed.sooday.dpdns.org/browse/%E7%9B%B8%E5%86%8C",
+				external: true,
+				icon: "mingcute:photo-album-2-line",
+			},
 		],
 	});
 
@@ -92,28 +96,28 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		// 子菜单
 		children: [
 			{
-				name: "GitHub",
-				url: "https://github.com/CuteLeaf/Firefly",
+				name: "导航页",
+				url: "https://hub.sooday.dpdns.org",
 				external: true,
-				icon: "fa7-brands:github",
+				icon: "material-symbols:manage-search",
 			},
 			{
-				name: "Gitee",
-				url: "https://gitee.com/CuteLeaf/Firefly",
+				name: "图床",
+				url: "https://blog-imgbed.sooday.dpdns.org",
 				external: true,
-				icon: "fa7-brands:gitee",
+				icon: "material-symbols:photo-library-rounded",
 			},
 			{
-				name: "QQ交流群",
-				url: "https://qm.qq.com/q/ZGsFa8qX2G",
+				name: "临时邮箱",
+				url: "https://cloudflare-temp-email.sooday.dpdns.org/",
 				external: true,
-				icon: "fa7-brands:qq",
+				icon: "material-symbols:attach-email-outline",
 			},
 			{
-				name: "Firefly文档",
-				url: "https://docs-firefly.cuteleaf.cn",
+				name: "Memos",
+				url: "https://memos.sooday.dpdns.org/",
 				external: true,
-				icon: "material-symbols:docs",
+				icon: "fa7-regular:bar-chart",
 			},
 		],
 	});
