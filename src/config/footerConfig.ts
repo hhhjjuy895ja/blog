@@ -1,8 +1,7 @@
 import type { FooterConfig } from "../types/footerConfig";
 
 export const footerConfig: FooterConfig = {
-	// 是否启用Footer HTML注入功能
-	enable: false,
+	// 是否在页脚注入自定义 HTML 内容
+	// 可以是任意 HTML 字符串，例如：'<p>Powered by Firefly</p>'
+	html: "",
 };
-
-// 直接编辑 config/FooterConfig.html 文件来添加备案号等自定义内容

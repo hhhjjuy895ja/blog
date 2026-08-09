@@ -39,28 +39,30 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 桌面背景图片（支持单张或多张随机）
 		// desktop: "assets/images/DesktopWallpaper/d1.avif",
 		desktop: [
-			"assets/images/DesktopWallpaper/d1.avif",
-			"assets/images/DesktopWallpaper/d2.avif",
-			"assets/images/DesktopWallpaper/d3.avif",
-			"assets/images/DesktopWallpaper/d4.avif",
-			"assets/images/DesktopWallpaper/d5.avif",
-			"assets/images/DesktopWallpaper/d6.avif",
+			"https://blog-imgbed.sooday.dpdns.org/file/pc/YxFFlI60.webp",
+			"https://t.alcy.cc/ycy",
+			"https://t.alcy.cc/moez",
+			"https://t.alcy.cc/ysz",
+			"https://t.alcy.cc/ai",
+			"https://t.alcy.cc/moe",
 		],
 		// 移动背景图片（支持单张或多张随机）
 		// mobile: "assets/images/MobileWallpaper/m1.avif",
 		mobile: [
-			"assets/images/MobileWallpaper/m1.avif",
-			"assets/images/MobileWallpaper/m2.avif",
-			"assets/images/MobileWallpaper/m3.avif",
-			"assets/images/MobileWallpaper/m4.avif",
-			"assets/images/MobileWallpaper/m5.avif",
-			"assets/images/MobileWallpaper/m6.avif",
+			"https://blog-imgbed.sooday.dpdns.org/file/cp/a91aHHHY.webp",
+			"https://t.alcy.cc/ycy",
+			"https://t.alcy.cc/moez",
+			"https://t.alcy.cc/ysz",
+			"https://t.alcy.cc/ai",
+			"https://t.alcy.cc/moemp",
 		],
 		// 背景视频播放地址
 		// 支持单个视频路径（字符串）或多个视频循环（数组，参考上面壁纸配置）
 		// 支持远程视频URL，本地视频请放在 public/assets/videos/ 目录下
 		// playerUrl: "/assets/videos/firefly.mp4",
-		playerUrl: "https://bed.twoleaf.cn/file/1785658612716_firefly.mp4",
+		playerUrl: [
+			"https://t.alcy.cc/acg",
+		],
 	},
 	// 横幅壁纸和全屏壁纸共享配置
 	common: {
@@ -73,17 +75,26 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			// 是否启用主页横幅文字
 			enable: true,
 			// 主页横幅主标题
-			title: "Lovely firefly!",
+			title: "旅人记",
 			// 主页横幅主标题字体大小
-			titleSize: "4.5rem",
+			titleSize: "3.8rem",
 			// 主页横幅副标题
 			subtitle: [
-				"In Reddened Chrysalis, I Once Rest",
-				"From Shattered Sky, I Free Fall",
-				"Amidst Silenced Stars, I Deep Sleep",
-				"Upon Lighted Fyrefly, I Soon Gaze",
-				"From Undreamt Night, I Thence Shine",
-				"In Finalized Morrow, I Full Bloom",
+				"旅途的终点，是新的开始。",
+				"出发吧，沿着花开的方向。",
+				"每一场相遇，都是久别重逢。",
+				"转瞬即逝的风景，才最珍贵。",
+				"时间很长，相遇很短，所以每一次驻足都值得被珍藏。",
+				"花开花落，旅人依旧。这便是我选择的日常。",
+				"花会凋零，但记忆不会。",
+				"即便转瞬即逝，也要留下痕迹。",
+				"美丽的花朵带刺，但人们依然追寻。",
+				"旅途的意义，在于遇见未曾预料的自己。",
+				"漫长的岁月里，每一次短暂的相遇都是独一无二的奇迹。",
+				"漫长的时间里，最珍贵的反而是那些'没什么特别'的日常。",
+				"不要回头，前方还有新的城镇和新的谎言在等着呢。",
+				"旅途的意义，或许就是学会与转瞬即逝的风景和解。",
+				"我带着关于你的记忆，继续走向下一个百年。",
 			],
 			// 主页横幅副标题字体大小
 			subtitleSize: "1.5rem",
@@ -97,7 +108,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 				// 删除速度（毫秒）
 				deleteSpeed: 50,
 				// 完全显示后的暂停时间（毫秒）
-				pauseTime: 2000,
+				pauseTime: 5000,
 			},
 		},
 		// 文章横幅信息："description" 显示描述，"meta" 显示日期、字数和阅读时长
@@ -107,7 +118,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 导航栏配置
 		navbar: {
 			// 导航栏透明模式："semi" 半透明，"full" 完全透明，"semifull" 动态透明
-			transparentMode: "semi",
+			transparentMode: "semifull",
 			// 毛玻璃模糊度，0 即关闭导航栏的毛玻璃
 			// 注意：导航栏子菜单与浮动面板始终保留毛玻璃，模糊度跟随此项但有最小值
 			blur: 5,
@@ -135,7 +146,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 壁纸轮播配置，横幅壁纸和全屏壁纸共享，仅在配置多张图片时生效
 		carousel: {
 			// 是否启用壁纸轮播；关闭时保持每次刷新随机显示一张
-			enable: false,
+			enable: true,
 			// 轮播切换间隔（毫秒）
 			interval: 5000,
 			// 过渡效果: 'fade' 渐变 | 'zoom' 缩放 | 'slide' 滑动 | 'kenburns' 旋转木马
@@ -156,9 +167,9 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 壁纸透明度
 		opacity: 0.8,
 		// 背景模糊度
-		blur: 10,
+		blur: 4,
 		// 卡片透明度，0-1之间，值越小越透明
-		cardOpacity: 0.5,
+		cardOpacity: 0.3,
 	},
 	// 全屏壁纸模式特有配置
 	fullscreen: {
