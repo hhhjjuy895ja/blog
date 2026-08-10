@@ -93,7 +93,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		children: [
 			{
 				name: "导航页",
-				url: "https://blog.sooday.dpdns.org",
+				url: "https://hub.sooday.dpdns.org",
 				external: true,
 				icon: "material-symbols:explore",
 			},
