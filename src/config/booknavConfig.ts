@@ -199,8 +199,8 @@ export const booknavConfig: BooknavGroup[] = [
 			{
 				title: "影视飓风",
 				url: "https://www.ysjf.com",
-				desc: "音乐转换工具",
-				icon: "https://cloudflare-imgbed.sooday.dpdns.org/file/图标/DyTWiTd7.webp",
+				desc: "影视飓风官网",
+				icon: "https://cloudflare-imgbed-dmu.pages.dev/file/icon/K7bRM6Bs.svg+xml",
 				weight: 10,
 			},
 			{
