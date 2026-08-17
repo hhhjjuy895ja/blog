@@ -1,11 +1,15 @@
 # build output
 dist/
 
+# generated vndb covers
+public/vndb-covers/
+
 # generated types
 .astro/
 
 # dependencies
 node_modules/
+.pnpm-store/
 
 # logs
 npm-debug.log*
@@ -44,3 +48,6 @@ package/
 .codex*
 .claude
 .mimocode
+
+# trae ide artifacts
+.trae-html-share-packages/
