@@ -3,7 +3,7 @@ title: api网站
 published: 2026-07-16
 updated: 2026-07-16
 description: 一些api网站
-image: https://t.alcy.cc/ycy
+image: https://pivix.mwm.moe/pivix
 tags:
   - 随机图
 category: 杂项
