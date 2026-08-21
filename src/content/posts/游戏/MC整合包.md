@@ -30,3 +30,4 @@ slug: MC-ZHB
 
 # [异界战斗幻想](https://www.bilibili.com/video/BV1xW421R7Gq/?spm_id_from=888.80997.embed_other.whitelist&t=5.127998&bvid=BV1xW421R7Gq)
 - [OTHERWORLD CLASH 异界战斗幻想 | XyeBBS - 我的世界中文论坛](https://www.xyebbs.com/res-id/XYAT/downloads)
+![1.mp4](https://blog-imgbed.sooday.dpdns.org/file/作业/33ucXklF.mp4)
