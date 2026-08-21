@@ -121,6 +121,12 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 				external: true,
 				icon: "material-symbols:forum",
 			},
+			{
+				name: "OpenListNext",
+				url: "https://openlistnext.sooday.dpdns.org",
+				external: true,
+				icon: "material-symbols:cloud-circle",
+			},
 		],
 	});
 
