@@ -9,7 +9,6 @@ public/vndb-covers/
 
 # dependencies
 node_modules/
-.pnpm-store/
 
 # logs
 npm-debug.log*
@@ -51,3 +50,6 @@ package/
 
 # trae ide artifacts
 .trae-html-share-packages/
+
+# pnpm store
+.pnpm-store

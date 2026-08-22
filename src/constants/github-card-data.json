@@ -1,0 +1,32 @@
+{
+	"cuteleaf/firefly": {
+		"description": "🍀Firefly, fresh and aesthetic Astro blog theme template. ",
+		"language": "Astro",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/43440669?v=4",
+		"license": "MIT"
+	},
+	"jkjoy/memos-on-cloudflare": {
+		"description": "基于Cloudflare workers + D1 + R2 + AI 实现Memos v0.28大部分功能",
+		"language": "TypeScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/23159890?v=4",
+		"license": null
+	},
+	"lbjxr/cf-navs": {
+		"description": null,
+		"language": "TypeScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/26642801?v=4",
+		"license": "MIT"
+	},
+	"lineagett/cf-workers-nav": {
+		"description": "✨一个部署在CF的轻量化导航页面，可移动卡片式书签，方便管理",
+		"language": "JavaScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/110317494?v=4",
+		"license": null
+	},
+	"marseventh/cloudflare-imgbed": {
+		"description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
+		"language": "JavaScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/108160987?v=4",
+		"license": "MIT"
+	}
+}
