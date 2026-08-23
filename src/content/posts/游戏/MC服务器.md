@@ -60,14 +60,15 @@ slug: MC-JC
 > - 若在游戏内使用，需要在指令前添加 `/` 符号。  
 > - **重要提醒**：使用前请确保拥有管理员权限（`op`），部分指令需要重启服务器才能生效。
 
-| 功能 | 指令 | 说明 |
-| :--- | :--- | :--- |
-| 死亡不掉落 | `gamerule keepInventory true` | 玩家死亡时不会掉落物品和经验 |
-| 禁用昼夜更替 | `gamerule doDaylightCycle false` | 固定游戏时间 |
-| 禁用自然生命恢复 | `gamerule naturalRegeneration false` | 玩家无法通过饥饿值恢复生命值 |
-| 禁用生物生成 | `gamerule doMobSpawning false` | 禁止自然生成怪物和动物 |
-| 禁用方块掉落 | `gamerule doTileDrops false` | 破坏方块时不会掉落物品 |
-| 开启雷电天气 | `weather thunder` | 将天气切换为雷暴天气 |
+| 功能       | 指令                                   | 说明                   |
+| :------- | :----------------------------------- | :------------------- |
+| 死亡不掉落    | `gamerule keepInventory true`        | 玩家死亡时不会掉落物品和经验       |
+| 禁用昼夜更替   | `gamerule doDaylightCycle false`     | 固定游戏时间               |
+| 禁用自然生命恢复 | `gamerule naturalRegeneration false` | 玩家无法通过饥饿值恢复生命值       |
+| 禁用生物生成   | `gamerule doMobSpawning false`       | 禁止自然生成怪物和动物          |
+| 禁用方块掉落   | `gamerule doTileDrops false`         | 破坏方块时不会掉落物品          |
+| 开启雷电天气   | `weather thunder`                    | 将天气切换为雷暴天气           |
+| 经验       | experience set 名称 数字 levels          | 将 [名称] 的经验等级设置为 [数字] |
 
 ---
 
