@@ -68,7 +68,7 @@ slug: MC-JC
 | 禁用生物生成   | `gamerule doMobSpawning false`       | 禁止自然生成怪物和动物          |
 | 禁用方块掉落   | `gamerule doTileDrops false`         | 破坏方块时不会掉落物品          |
 | 开启雷电天气   | `weather thunder`                    | 将天气切换为雷暴天气           |
-| 经验       | experience set 名称 数字 levels          | 将 [名称] 的经验等级设置为 [数字] |
+| 经验       | `experience set 名称 数字 levels`        | 将 [名称] 的经验等级设置为 [数字] |
 
 ---
 
