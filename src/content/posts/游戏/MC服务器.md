@@ -10,6 +10,7 @@ tags:
 category: 游戏
 pinned: true
 slug: MC-JC
+series: MC
 ---
 # [简幻欢 · 我的世界服务器指南 ](https://mc-server-opening-tutorial-html.sooday.dpdns.org/)
 
