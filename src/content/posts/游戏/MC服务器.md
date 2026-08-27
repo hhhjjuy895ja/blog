@@ -11,7 +11,7 @@ category: 游戏
 pinned: true
 slug: MC-JC
 series: MC
-seriesOrder: "1"
+seriesOrder: 1
 ---
 # [简幻欢 · 我的世界服务器指南 ](https://mc-server-opening-tutorial-html.sooday.dpdns.org/)
 
