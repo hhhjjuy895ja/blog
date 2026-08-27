@@ -51,5 +51,5 @@ package/
 # trae ide artifacts
 .trae-html-share-packages/
 
-# pnpm store
-.pnpm-store
+# local pnpm store
+.pnpm-store/
