@@ -17,7 +17,7 @@ export const announcementConfig: AnnouncementConfig = {
 		text: "了解更多",
 		// 链接 URL
 		url: "/about/",
-		// 内部链接
+		// 外部链接
 		external: false,
 	},
 };
