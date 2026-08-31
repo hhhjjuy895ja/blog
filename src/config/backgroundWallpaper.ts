@@ -39,7 +39,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 桌面背景图片（支持单张或多张随机）
 		// desktop: "assets/images/DesktopWallpaper/d1.avif",
 		desktop: [
-			"https://blog-imgbed.sooday.dpdns.org/file/pc/YxFFlI60.webp",
+			"https://blog-imgbed.sooday.dpdns.org/file/Wallpaper/pc/YxFFlI60.webp",
 			"https://t.alcy.cc/ycy",
 			"https://t.alcy.cc/moez",
 			"https://t.alcy.cc/ysz",
@@ -49,7 +49,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 移动背景图片（支持单张或多张随机）
 		// mobile: "assets/images/MobileWallpaper/m1.avif",
 		mobile: [
-			"https://blog-imgbed.sooday.dpdns.org/file/cp/a91aHHHY.webp",
+			"https://blog-imgbed.sooday.dpdns.org/file/Wallpaper/cp/a91aHHHY.webp",
 			"https://t.alcy.cc/ycy",
 			"https://t.alcy.cc/moez",
 			"https://t.alcy.cc/ysz",
