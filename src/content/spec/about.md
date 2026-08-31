@@ -26,7 +26,7 @@
 
 如果你有什么想对我说的，或者只是想打个招呼，都可以通过以下方式找到我：
 
-- 邮箱：  `blog@sooday.dpdns.org`
+- 邮箱：  `[blog@sooday.dpdns.org](mailto:blog@sooday.dpdns.org)`
 - 评论区：在任意文章下留言就好，我常来打扫小窝😊
 
 ---
