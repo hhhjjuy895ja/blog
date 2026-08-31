@@ -9,7 +9,6 @@ public/vndb-covers/
 
 # dependencies
 node_modules/
-.pnpm-store/
 
 # logs
 npm-debug.log*
@@ -48,6 +47,3 @@ package/
 .codex*
 .claude
 .mimocode
-
-# IDE/agent tooling
-.trae-html-share-packages/
