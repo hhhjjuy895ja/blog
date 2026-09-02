@@ -73,13 +73,6 @@ export const booknavConfig: BooknavGroup[] = [
 				icon: "https://cloudflare-imgbed.sooday.dpdns.org/file/图标/WQx4L0NO.webp",
 				weight: 10,
 			},
-			{
-				title: "OpenListNext",
-				url: "https://openlistnext.sooday.dpdns.org",
-				desc: "网盘聚合",
-				icon: "https://cloudflare-imgbed-dmu.pages.dev/file/icon/uB1qo0BL.webp",
-				weight: 10,
-			},
 		],
 	},
 	{
