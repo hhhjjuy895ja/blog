@@ -39,7 +39,6 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 			"https://api.injahow.cn/meting/?server=:server&type=:type&id=:id",
 			"https://api.moeyao.cn/meting/?server=:server&type=:type&id=:id",
             "https://met.liiiu.cn/meting/api?server=:server&type=:type&id=:id",
-			"https://meting-api.hhhjjuy895ja.deno.net/api",
             "https://meting-ve.2333332.xyz/api",
             "https://meting-api.saop.cc/api",
             "https://met.api.xiaoguan.fit/api",
