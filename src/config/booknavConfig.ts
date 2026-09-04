@@ -282,6 +282,13 @@ export const booknavConfig: BooknavGroup[] = [
 				icon: "https://cloudflare-imgbed-dmu.pages.dev/file/icon/kHx1Y7pi.webp",
 				weight: 10,
 			},
+			{
+				title: "SnapAny",
+				url: "https://snapany.com/zh",
+				desc: "视频下载",
+				icon: "https://blog-imgbed.sooday.dpdns.org/file/icon/uaKssWSd.webp",
+				weight: 10,
+			},
 		],
 	},
 	{
