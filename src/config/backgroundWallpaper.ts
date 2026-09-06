@@ -43,7 +43,6 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			"https://t.alcy.cc/ycy",
 			"https://t.alcy.cc/moez",
 			"https://t.alcy.cc/ysz",
-			"https://t.alcy.cc/ai",
 			"https://t.alcy.cc/moe",
 		],
 		// 移动背景图片（支持单张或多张随机）
@@ -53,7 +52,6 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			"https://t.alcy.cc/ycy",
 			"https://t.alcy.cc/moez",
 			"https://t.alcy.cc/ysz",
-			"https://t.alcy.cc/ai",
 			"https://t.alcy.cc/moemp",
 		],
 		// 背景视频播放地址
