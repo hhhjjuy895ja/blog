@@ -68,8 +68,6 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			// 书签导航
 			LinkPresets.Booknav,
 
-			// 项目
-			LinkPresets.Projects,
 
 			// 哔哩哔哩追番
 			LinkPresets.Bilibili,
