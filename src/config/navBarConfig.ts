@@ -68,6 +68,9 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			// 书签导航
 			LinkPresets.Booknav,
 
+			// 项目
+			LinkPresets.Projects,
+
 			// 哔哩哔哩追番
 			LinkPresets.Bilibili,
 
@@ -104,28 +107,28 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		// 子菜单
 		children: [
 			{
-				name: "GitHub",
-				url: "https://github.com/CuteLeaf/Firefly",
+				name: "导航页",
+				url: "https://nav.sooday.dpdns.org",
 				external: true,
-				icon: "fa7-brands:github",
+				icon: "material-symbols:explore",
 			},
 			{
-				name: "Gitee",
-				url: "https://gitee.com/CuteLeaf/Firefly",
+				name: "图床",
+				url: "https://blog-imgbed.sooday.dpdns.org/",
 				external: true,
-				icon: "fa7-brands:gitee",
+				icon: "material-symbols:photo-library",
 			},
 			{
-				name: "QQ交流群",
-				url: "https://qm.qq.com/q/ZGsFa8qX2G",
+				name: "临时邮箱",
+				url: "https://cloudflare-temp-email.sooday.dpdns.org/",
 				external: true,
-				icon: "fa7-brands:qq",
+				icon: "material-symbols:mail",
 			},
 			{
-				name: "Firefly文档",
-				url: "https://docs-firefly.cuteleaf.cn",
+				name: "Memos",
+				url: "https://memos.sooday.dpdns.org/",
 				external: true,
-				icon: "material-symbols:docs",
+				icon: "material-symbols:forum",
 			},
 		],
 	});
