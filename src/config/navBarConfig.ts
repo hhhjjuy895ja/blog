@@ -68,7 +68,6 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			// 书签导航
 			LinkPresets.Booknav,
 
-
 			// 哔哩哔哩追番
 			LinkPresets.Bilibili,
 
@@ -117,17 +116,17 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 				icon: "material-symbols:photo-library",
 			},
 			{
-			name: "临时邮箱",
-			url: "https://cloudflare-temp-email.sooday.dpdns.org/",
-			external: true,
-			icon: "material-symbols:mail",
-		},
-		{
-			name: "Memos",
-			url: "https://memos.sooday.dpdns.org/",
-			external: true,
-			icon: "material-symbols:forum",
-		},
+				name: "临时邮箱",
+				url: "https://cloudflare-temp-email.sooday.dpdns.org/",
+				external: true,
+				icon: "material-symbols:mail",
+			},
+			{
+				name: "Memos",
+				url: "https://memos.sooday.dpdns.org/",
+				external: true,
+				icon: "material-symbols:forum",
+			},
 		],
 	});
 

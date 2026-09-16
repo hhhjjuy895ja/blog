@@ -104,6 +104,7 @@ export const siteConfig: SiteConfig = {
 		logo: {
 			type: "image",
 			value: "/favicon/SooDay.png",
+			valueDark: "/favicon/SooDay.png",
 			alt: "🍀",
 		},
 		// 导航栏标题
@@ -276,7 +277,7 @@ export const siteConfig: SiteConfig = {
 		// 	game: false, // 禁用游戏分类显示
 		// },
 		// NSFW 处理："off" 不过滤 | "blur" 仅模糊封面 | "hide" 隐藏条目
-		nsfw: "hide",
+		nsfw: "blur",
 	},
 
 	// ── VNDB配置 ──────────────────────────────────
@@ -296,7 +297,7 @@ export const siteConfig: SiteConfig = {
 		// 私密列表访问令牌，仅 static 模式下使用；不要把真实令牌提交到公开仓库！
 		apiToken: "",
 		// NSFW 处理："off" 不过滤 | "blur" 仅模糊封面 | "hide" 隐藏条目
-		nsfw: "blur",
+		nsfw: "hide",
 	},
 
 	// ── MyAnimeList配置 ──────────────────────────────────
