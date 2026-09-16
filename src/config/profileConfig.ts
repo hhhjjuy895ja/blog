@@ -22,6 +22,12 @@ export const profileConfig: ProfileConfig = {
 	// showName: true 时显示图标和名称，false 时只显示图标
 	links: [
 		{
+			name: "Home",
+			icon: "material-symbols:first-page-rounded",
+			url: "https://www.sooday.dpdns.org",
+			showName: false,
+		},
+		{
 			name: "GitHub",
 			icon: "fa7-brands:github",
 			url: "https://github.com/hhhjjuy895ja",
