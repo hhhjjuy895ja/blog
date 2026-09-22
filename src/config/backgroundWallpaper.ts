@@ -115,6 +115,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 					name: "GitHub",
 					icon: "fa7-brands:github",
 					url: "https://github.com/hhhjjuy895ja",
+					showName: true,
 				},
 				{
 					name: "Email",

@@ -4,5 +4,29 @@
 		"language": "Astro",
 		"avatarUrl": "https://avatars.githubusercontent.com/u/43440669?v=4",
 		"license": "MIT"
+	},
+	"jkjoy/memos-on-cloudflare": {
+		"description": "基于Cloudflare workers + D1 + R2 + AI 实现Memos v0.28大部分功能",
+		"language": "TypeScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/23159890?v=4",
+		"license": null
+	},
+	"lbjxr/cf-navs": {
+		"description": "运行在 Cloudflare Workers 上，无需自建服务器的书签导航站",
+		"language": "TypeScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/26642801?v=4",
+		"license": "Apache-2.0"
+	},
+	"marseventh/cloudflare-imgbed": {
+		"description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
+		"language": "JavaScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/108160987?v=4",
+		"license": "MIT"
+	},
+	"xizeyoupan/meting-api": {
+		"description": "🐳 Meting API 的容器化与部署",
+		"language": "JavaScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/44920131?v=4",
+		"license": null
 	}
 }
