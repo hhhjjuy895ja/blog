@@ -111,7 +111,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			},
 			{
 				name: "图床",
-				url: "https://=imgbed.sooday.qzz.io/",
+				url: "https://imgbed.sooday.qzz.io/",
 				external: true,
 				icon: "material-symbols:photo-library",
 			},
