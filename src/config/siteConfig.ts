@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "SooDay的小窝",
 
 	// 站点 URL
-	site_url: "https://blog.sooday.dpdns.org",
+	site_url: "https://blog.sooday.qzz.io",
 
 	// 站点描述
 	description: "收藏二次元日常与生活小确幸，愿成为你网络漫步时的温暖歇脚处。",

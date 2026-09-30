@@ -24,7 +24,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "Home",
 			icon: "material-symbols:first-page-rounded",
-			url: "https://www.sooday.dpdns.org",
+			url: "https://www.sooday.qzz.io",
 			showName: false,
 		},
 		{
@@ -36,7 +36,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "Email",
 			icon: "fa7-solid:envelope",
-			url: "mailto:blog@sooday.dpdns.org",
+			url: "mailto:sooday@sooday.qzz.io",
 			showName: false,
 		},
 		{
