@@ -12,7 +12,7 @@ pinned: true
 slug: MC-JC
 series: MC
 seriesOrder: 1
-image: https://blog-imgbed.sooday.dpdns.org/file/blog/Cover/W0efdz0E.webp
+image: https://cloudflare-imgbed-6w6.pages.dev/file/blog/Cover/W0efdz0E.webp
 ---
 # [简幻欢 · 我的世界服务器指南 ](https://mc-server-opening-tutorial-html.sooday.dpdns.org/)
 
