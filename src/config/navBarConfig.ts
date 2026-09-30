@@ -105,25 +105,25 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		children: [
 			{
 				name: "导航页",
-				url: "https://nav.sooday.dpdns.org",
+				url: "https://nav.sooday.qzz.io",
 				external: true,
 				icon: "material-symbols:explore",
 			},
 			{
 				name: "图床",
-				url: "https://blog-imgbed.sooday.dpdns.org/",
+				url: "https://=imgbed.sooday.qzz.io/",
 				external: true,
 				icon: "material-symbols:photo-library",
 			},
 			{
 				name: "临时邮箱",
-				url: "https://cloudflare-temp-email.sooday.dpdns.org/",
+				url: "https://cloudflare-temp-email.sooday.qzz.io",
 				external: true,
 				icon: "material-symbols:mail",
 			},
 			{
 				name: "Memos",
-				url: "https://memos.sooday.dpdns.org/",
+				url: "https://memos.sooday.qzz.io/",
 				external: true,
 				icon: "material-symbols:forum",
 			},
